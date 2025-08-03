@@ -1,0 +1,14 @@
+E:\VScodetim\BasicLinq\bin\Debug\net8.0\BasicLinq.exe
+E:\VScodetim\BasicLinq\bin\Debug\net8.0\BasicLinq.deps.json
+E:\VScodetim\BasicLinq\bin\Debug\net8.0\BasicLinq.runtimeconfig.json
+E:\VScodetim\BasicLinq\bin\Debug\net8.0\BasicLinq.dll
+E:\VScodetim\BasicLinq\bin\Debug\net8.0\BasicLinq.pdb
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\BasicLinq.GeneratedMSBuildEditorConfig.editorconfig
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\BasicLinq.AssemblyInfoInputs.cache
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\BasicLinq.AssemblyInfo.cs
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\BasicLinq.csproj.CoreCompileInputs.cache
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\BasicLinq.dll
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\refint\BasicLinq.dll
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\BasicLinq.pdb
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\BasicLinq.genruntimeconfig.cache
+E:\VScodetim\BasicLinq\obj\Debug\net8.0\ref\BasicLinq.dll

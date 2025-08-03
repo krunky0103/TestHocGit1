@@ -1,0 +1,14 @@
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\Ex1.1.GeneratedMSBuildEditorConfig.editorconfig
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\Ex1.1.AssemblyInfoInputs.cache
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\Ex1.1.AssemblyInfo.cs
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\Ex1.1.csproj.CoreCompileInputs.cache
+E:\VScodetim\Ex1.1\bin\Debug\net8.0\Ex1.1.exe
+E:\VScodetim\Ex1.1\bin\Debug\net8.0\Ex1.1.deps.json
+E:\VScodetim\Ex1.1\bin\Debug\net8.0\Ex1.1.runtimeconfig.json
+E:\VScodetim\Ex1.1\bin\Debug\net8.0\Ex1.1.dll
+E:\VScodetim\Ex1.1\bin\Debug\net8.0\Ex1.1.pdb
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\Ex1.1.dll
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\refint\Ex1.1.dll
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\Ex1.1.pdb
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\Ex1.1.genruntimeconfig.cache
+E:\VScodetim\Ex1.1\obj\Debug\net8.0\ref\Ex1.1.dll
